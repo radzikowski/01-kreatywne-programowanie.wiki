@@ -1,0 +1,1 @@
+# Dokument w którym zapiszemy założenia projektowe
